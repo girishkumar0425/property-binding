@@ -1,0 +1,16 @@
+<mvc:View controllerName="propertybinding.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <VBox id="vboxDetails">
+    <Label id="EmployeeID" text="Employee ID:"/>
+    <Input type="Text" editable="false" id="txtEmpId" value="{empdetails>/ID}"/>
+
+    <Label id="EmployeeName" text="Employee Name:"/>
+    <Input type="Text" editable="false" id="txtEmpName" value="{empdetails>/Name}"/>
+
+    <Label id="EmployeeDesc" text="Employee Desgn:"/>
+    <Input type="Text" editable="false" id="txtEmpDesc" value="{empdetails>/Desc}"/>
+</VBox>
+    </Page>
+</mvc:View>
